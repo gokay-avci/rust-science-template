@@ -1,0 +1,8 @@
+# cargo-generate.toml
+
+[template]
+
+[placeholders.description]
+type = "string"
+prompt = "One-sentence description"
+default = "A small scientific Rust tool."
